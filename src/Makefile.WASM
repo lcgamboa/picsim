@@ -10,7 +10,7 @@ MKDIR = mkdir -p
 FLAGS=  -Werror -O2  
 
 LINK=    -s DEMANGLE_SUPPORT=0 -s SAFE_HEAP=0 -s ASSERTIONS=0 \
-	 -s TOTAL_MEMORY=16MB -s --preload-file assets  -s --pre-js load.js\
+	 -s TOTAL_MEMORY=16MB -s --preload-file wasm/assets  -s --pre-js wasm/load.js\
        	 -s EXPORTED_FUNCTIONS='["_main","_dirt_load"]' 
 
 #FLAGS+=-s USE_PTHREADS=1 -s PTHREAD_POOL_SIZE=2
